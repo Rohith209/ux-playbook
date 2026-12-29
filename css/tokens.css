@@ -1,0 +1,75 @@
+/* Design tokens. Change the look of the whole playbook from this file. */
+@font-face { font-family: 'Cardo'; src: url('../assets/fonts/cardo-400.woff') format('woff'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Cardo'; src: url('../assets/fonts/cardo-400-italic.woff') format('woff'); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Fira Sans'; src: url('../assets/fonts/fira-sans-400.woff') format('woff'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Fira Sans'; src: url('../assets/fonts/fira-sans-400-italic.woff') format('woff'); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Fira Sans'; src: url('../assets/fonts/fira-sans-500.woff') format('woff'); font-weight: 500; font-display: swap; }
+@font-face { font-family: 'Fira Sans'; src: url('../assets/fonts/fira-sans-600.woff') format('woff'); font-weight: 600; font-display: swap; }
+
+:root {
+  color-scheme: light;
+
+  /* Colour */
+  --paper: #f7f5ef;
+  --paper-2: #eeebe1;
+  --surface: #fdfcf9;
+  --ink: #1f2226;
+  --muted: #5b5e63;
+  --line: #d8d4c8;
+  --control-line: #85837b;     /* 3:1 on paper, for control boundaries */
+  --blue: #1d3f94;
+  --blue-soft: #dde3f2;
+  --orange: #e2701b;           /* fills and shapes only */
+  --orange-text: #a84a08;      /* passes AA as text on paper */
+  --orange-soft: #f8e3d0;
+  --on-blue: #ffffff;
+  --band: #1b3577;
+  --band-ink: #f7f5ef;
+  --band-muted: #c4cde6;
+  --band-line: #48609f;
+  --band-accent: #ffa45c;
+
+  /* Type */
+  --serif: 'Cardo', 'Bembo', 'Iowan Old Style', Georgia, serif;
+  --sans: 'Fira Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --t-small: 0.9375rem;
+  --t-body: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
+  --t-lead: clamp(1.3125rem, 1.15rem + 0.75vw, 1.75rem);
+  --t-h3: clamp(1.3125rem, 1.2rem + 0.5vw, 1.5625rem);
+  --t-h2: clamp(1.875rem, 1.5rem + 1.6vw, 2.75rem);
+  --t-h1: clamp(2.75rem, 1.7rem + 4.6vw, 6rem);
+
+  /* Space */
+  --s1: 0.5rem; --s2: 1rem; --s3: 1.5rem; --s4: 2rem;
+  --s5: clamp(2.25rem, 1.8rem + 2vw, 3.5rem);
+  --s6: clamp(3.5rem, 2.5rem + 4.5vw, 7rem);
+  --gutter: clamp(1.25rem, 0.6rem + 3vw, 4rem);
+  --page: 84rem;
+  --measure: 40rem;
+  --col-gap: clamp(1.25rem, 0.5rem + 2.5vw, 3rem);
+
+  --ease: cubic-bezier(.2, .7, .2, 1);
+  --radius: 3px;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --paper: #17191e;
+  --paper-2: #20232a;
+  --surface: #1c1f25;
+  --ink: #ebe7dd;
+  --muted: #a9a89f;
+  --line: #363a43;
+  --control-line: #7d818b;
+  --blue: #a3b9f7;
+  --blue-soft: #293453;
+  --orange: #f08a3c;
+  --orange-text: #f7a566;
+  --orange-soft: #43301f;
+  --on-blue: #14171c;
+  --band: #202b4b;
+  --band-ink: #ebe7dd;
+  --band-muted: #b3bcd6;
+  --band-line: #4a5780;
+  --band-accent: #f7a566;
+}
